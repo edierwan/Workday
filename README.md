@@ -1,3 +1,5 @@
+> This repository has moved to https://git.getouch.my/getouch/Workday
+
 # Workday HRMS
 
 A modern Human Resource Management System (HRMS) built with Next.js 15, TypeScript, Tailwind CSS, and Supabase, inspired by Workday's interface.
